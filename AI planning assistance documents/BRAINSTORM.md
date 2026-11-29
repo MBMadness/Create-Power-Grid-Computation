@@ -41,6 +41,7 @@ Claude only brainstorms, advises on structure, teaches and reviews. It does not 
 - **Mode:** the building system is defined in creative first. Survival progression then sets the tiers.
 - **Tiers:** none are explicit. Resource availability shapes what is practical: a cheap device is placed and timed, an expensive one is delivered.
 - **Rewards beyond destruction:** exploration and mapping, logistics, mining and terraforming, challenges.
+- **Customizability is rewarded everywhere (developer, session 02):** every system rewards the custom option over the premade one, **including methods of manufacturing**. See "Premade vs custom" in section 3 for where the current ideas still lean premade.
 
 ## 2. The modular core
 ### Scale
@@ -99,6 +100,17 @@ Claude only brainstorms, advises on structure, teaches and reviews. It does not 
   - a CAD copy comes from the design, not from the part.
 - **Failure is hidden defects.**
 - **Finding them:** telemetry first. Inspection tools and test benches come later. Otherwise you find them when something fails.
+
+### Premade vs custom (open, session 02)
+Under the customizability rule (section 1), these current ideas still have a fixed or premade side. Each needs the developer's call.
+- **Machine recipes are fixed** (Manufacturing, bootstrapping). Directly against the rule. Already parked: `PIN:` making machine recipes modular.
+- **Computers: ready-made vs custom-built** (section 5), "very different systems", `DEFINE LATER`.
+- **Basic (stock) parts** (section 2) are the premade floor every player-made module is built from.
+- **CAD templates enforce their rules** (Later: the CAD); free builds are judged but can be approved anyway.
+- **Built-in template list with tutorial presets** (section 5, node graph).
+- **Power Grid's PCBs** (section 4) come premade from another mod's design table but can be used as parts.
+- **Manufacturing methods themselves:** the four processes (machining, joining, forming and casting, electronics fabrication) are a fixed list; so far nothing lets players design or modify a process, only choose machines and conditions.
+- Q: For each item: keep a premade option as an on-ramp, make it customizable, or both with the custom path rewarded (how: quality, cost, failure %, performance)?
 
 ## 4. Electrical, signals, wiring
 - **Externally** everything follows Power Grid. **Internally** it is numbers, kept cheap:
@@ -212,6 +224,7 @@ Claude only brainstorms, advises on structure, teaches and reviews. It does not 
 - Q: Node graph: the node set, the UI/UX node, the debugger.
 - Q: Socket fit and retention systems.
 - Q: Machine recipes and bootstrapping.
+- Q: Premade vs custom, item by item (section 3), including customizable manufacturing methods.
 - Q: Network job transfer.
 
 ## Learning track (separate from the design)
