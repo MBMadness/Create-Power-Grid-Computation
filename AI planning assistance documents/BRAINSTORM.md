@@ -50,9 +50,18 @@ Claude only brainstorms, advises on structure, teaches and reviews. It does not 
 - **One grid** runs across blocks: a machine can span many blocks seamlessly.
 
 ### Parts and modules
-- **Basic (stock) parts** have a minimum size. The families are:
-  - electrical, mechanical, fluid, sensing / IO;
-  - **ports and interfaces**: shaft to mini-shaft, Power Grid connector to the internal system, and so on.
+- **Basic (stock) parts** have a minimum size. The families are (all kept, session 02):
+  - **structural:** members (beam, strut, rod), plates / shells (panels, skins), fasteners (bolt, rivet, pin, weld / bond);
+  - **mechanical:** shaft, bearing, gear / belt, linkage / lever / cam, spring, coupling / clutch / brake;
+  - **fluid:** pipe / duct, tank / vessel, valve, pump / compressor, nozzle, seal;
+  - **electrical:** conductor, resistor, capacitor, inductor / transformer, diode, switch / relay / transistor, fuse / breaker, source (cell / battery);
+  - **transducers (sensing / IO):** sensor, actuator / motor, generator, indicator / display;
+  - **ports and interfaces**: connector / socket / port; shaft to mini-shaft, Power Grid connector to the internal system, and so on;
+  - **thermal:** heat sink / radiator, insulator.
+  - NOTE: aviation parts (airfoils, control surfaces) are built from these, not basic types.
+  - Q: Organize parts by job as well as family (carry load, transmit, convert, store, control)? Suggested, not decided.
+- **Physics comes from other mods (developer, session 02):** we don't simulate the physics ourselves where a mod already does it; adding those mods on (as dependencies or compat addons) is the best case. Our parts supply the data those mods need. Known so far: Create (rotation, fluids), Create: Power Grid (electricity), Sable (rigid-body physics, optional). Heat is already deferred to heat mods (section 4).
+  - Q: Which mods cover the rest (structural loads, aerodynamics, detailed fluids, heat)? Checked wiki-first, per the ground rules.
 - **Player-made modules** are built from simpler modules, with in/outs defined by the maker or by defaults.
   - Example: turbine fan + rotational accelerometer → voltage out → RPM monitor.
 - **Nesting is unlimited.** Size is the only limit, because every module takes up space. The smallest player-made modules will likely be electronic.
